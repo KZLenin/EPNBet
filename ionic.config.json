@@ -1,0 +1,7 @@
+{
+  "name": "EPNBet",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
