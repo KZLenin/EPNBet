@@ -1,0 +1,20 @@
+{
+  "/sportsapi": {
+    "target": "https://www.thesportsdb.com",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/sportsapi": ""
+    }
+  },
+  "/sportimages": {
+    "target": "https://r2.thesportsdb.com",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/sportimages": ""
+    }
+  }
+}

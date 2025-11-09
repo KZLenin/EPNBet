@@ -3,5 +3,15 @@
   "integrations": {
     "capacitor": {}
   },
-  "type": "angular"
+  "type": "angular",
+  "proxy": [
+    {
+      "path": "/sportsapi",
+      "proxyUrl": "https://www.thesportsdb.com"
+    },
+    {
+      "path": "/sportimages",
+      "proxyUrl": "https://r2.thesportsdb.com"
+    }
+  ]
 }
